@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,9.0.4-9.0.4-0~ubuntu24.04.1*%
-%TF.CreationDate,2025-10-01T01:35:19+02:00*%
+%TF.CreationDate,2025-10-01T01:47:28+02:00*%
 %TF.ProjectId,ModuCard-mms-extension-pdw-board,4d6f6475-4361-4726-942d-6d6d732d6578,1.1.1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Copper,L2,Inr*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 9.0.4-9.0.4-0~ubuntu24.04.1) date 2025-10-01 01:35:19*
+G04 Created by KiCad (PCBNEW 9.0.4-9.0.4-0~ubuntu24.04.1) date 2025-10-01 01:47:28*
 %MOMM*%
 %LPD*%
 G01*
@@ -453,7 +453,7 @@ X88980000Y15460001D03*
 X93130000Y89185001D03*
 X59530000Y22660001D03*
 X79380000Y24960001D03*
-X94780000Y23110001D03*
+X94180000Y23110001D03*
 X92530000Y17360001D03*
 X87580000Y44560001D03*
 X79730000Y17010001D03*
